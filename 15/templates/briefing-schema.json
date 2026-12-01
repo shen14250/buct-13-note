@@ -1,0 +1,76 @@
+{
+  "_note": "从笔记生成汇报提纲的字段字典与骨架模板（示例，不冒充正式案例结果）。result.json 按此结构产出。",
+  "opening": {
+    "question": "<开场问题：对象、现象、悬念>",
+    "script": "<口播词，一句可直接念出>",
+    "anchor": "<笔记锚点：第 N 段 / §X>"
+  },
+  "method_slide": {
+    "narrative": "<方法图讲法：先讲什么、再讲什么、图里各部分对应什么>",
+    "script": "<口播词>",
+    "anchor": "<笔记锚点>"
+  },
+  "results": [
+    {
+      "claim": "<结果一：数值、方向、显著性>",
+      "anchor": "<笔记锚点>",
+      "script": "<口播词>"
+    },
+    {
+      "claim": "<结果二>",
+      "anchor": "<笔记锚点>",
+      "script": "<口播词>"
+    },
+    {
+      "claim": "<结果三>",
+      "anchor": "<笔记锚点>",
+      "script": "<口播词>"
+    }
+  ],
+  "controversy": {
+    "claim": "<争议点：来自笔记的局限、矛盾或未解问题>",
+    "anchor": "<笔记锚点>",
+    "derived": false,
+    "derivation_note": "<若 derived=true，写提炼依据>",
+    "script": "<口播词>"
+  },
+  "conclusion": {
+    "claim": "<结论：回答了什么、得到什么结论、留下什么开放问题>",
+    "script": "<口播词>",
+    "anchor": "<笔记锚点>"
+  },
+  "slides": [
+    {
+      "page": 1,
+      "topic": "开场问题",
+      "script": "<口播词>",
+      "anchor": "<笔记锚点>",
+      "duration_sec": 60
+    },
+    {
+      "page": 2,
+      "topic": "方法图讲法",
+      "script": "<口播词>",
+      "anchor": "<笔记锚点>",
+      "duration_sec": 90
+    }
+  ],
+  "sources": [
+    {
+      "path": "<实际笔记路径>"
+    }
+  ],
+  "uncertainty": [
+    {
+      "item": "<缺失或读不出的项>",
+      "why": "<原因>"
+    }
+  ],
+  "change_log": [
+    {
+      "time": "<ISO 时间>",
+      "what": "<改动>",
+      "why": "<原因>"
+    }
+  ]
+}
