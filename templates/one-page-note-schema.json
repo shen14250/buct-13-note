@@ -1,0 +1,63 @@
+{
+  "_note": "一页纸结构化笔记的字段字典与骨架模板（示例，不冒充正式案例结果）。result.json 按此结构产出。",
+  "output_contract": {
+    "question": "<研究问题：对象、自变量或处理、因变量或目标、要回答的问题或假设>",
+    "method": "<方法：对象怎么选、数据怎么来、关键参数与前提条件>",
+    "results": [
+      {
+        "claim": "<主要结果一：数值、方向、显著性、比较对象>",
+        "evidence": "<支撑该结果的原文片段>",
+        "anchor": "第 N 段 / §X"
+      },
+      {
+        "claim": "<主要结果二>",
+        "evidence": "<原文片段>",
+        "anchor": "第 N 段 / §X"
+      },
+      {
+        "claim": "<主要结果三>",
+        "evidence": "<原文片段>",
+        "anchor": "第 N 段 / §X"
+      }
+    ],
+    "limitations": [
+      {
+        "claim": "<局限一>",
+        "evidence": "<原文片段或说明>",
+        "anchor": "第 N 段 / §X",
+        "derived": false
+      },
+      {
+        "claim": "<局限二>",
+        "evidence": "<原文片段或说明>",
+        "anchor": "第 N 段 / §X",
+        "derived": false
+      }
+    ],
+    "extension": {
+      "claim": "<一条可延伸方向>",
+      "anchor": "第 N 段 / §X 或 null",
+      "derived": true,
+      "derivation_note": "<若 derived=true，写推理依据>"
+    }
+  },
+  "sources": [
+    {
+      "path": "<实际材料路径>",
+      "how": "pymupdf / pdftotext / OCR"
+    }
+  ],
+  "uncertainty": [
+    {
+      "item": "<缺失或读不出的项>",
+      "why": "<原因>"
+    }
+  ],
+  "change_log": [
+    {
+      "time": "<ISO 时间>",
+      "what": "<改动>",
+      "why": "<原因>"
+    }
+  ]
+}
