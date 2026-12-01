@@ -1,0 +1,68 @@
+{
+  "_note": "多篇对比笔记表的字段字典与骨架模板（示例，不冒充正式案例结果）。result.json 按此结构产出。",
+  "papers": [
+    {
+      "paper_id": "P1",
+      "title": "<文献标题>",
+      "research_object": "<研究对象、人群、材料或系统>",
+      "method": "<方法：含关键参数>",
+      "sample_size": "<样本量：数值加单位，未报告填 null>",
+      "main_conclusion": "<主要结论：方向、数值、比较对象>",
+      "limitation": "<局限>",
+      "anchor": "第 N 段 / §X"
+    },
+    {
+      "paper_id": "P2",
+      "title": "<文献标题>",
+      "research_object": "<研究对象、人群、材料或系统>",
+      "method": "<方法：含关键参数>",
+      "sample_size": "<样本量：数值加单位，未报告填 null>",
+      "main_conclusion": "<主要结论：方向、数值、比较对象>",
+      "limitation": "<局限>",
+      "anchor": "第 N 段 / §X"
+    },
+    {
+      "paper_id": "P3",
+      "title": "<文献标题>",
+      "research_object": "<研究对象、人群、材料或系统>",
+      "method": "<方法：含关键参数>",
+      "sample_size": "<样本量：数值加单位，未报告填 null>",
+      "main_conclusion": "<主要结论：方向、数值、比较对象>",
+      "limitation": "<局限>",
+      "anchor": "第 N 段 / §X"
+    }
+  ],
+  "consensus": [
+    {
+      "claim": "<三篇一致的结论>",
+      "papers": ["P1", "P2", "P3"],
+      "anchor": "<来源>"
+    }
+  ],
+  "divergence": [
+    {
+      "claim": "<差异点>",
+      "papers": ["P1", "P2"],
+      "anchor": "<来源>"
+    }
+  ],
+  "summary": "<一段话总结三者共识与分歧>",
+  "sources": [
+    {
+      "path": "<实际材料路径>"
+    }
+  ],
+  "uncertainty": [
+    {
+      "item": "<缺失或读不出的项>",
+      "why": "<原因>"
+    }
+  ],
+  "change_log": [
+    {
+      "time": "<ISO 时间>",
+      "what": "<改动>",
+      "why": "<原因>"
+    }
+  ]
+}
